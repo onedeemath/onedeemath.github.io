@@ -1,0 +1,15 @@
+---
+layout: archive
+title: All Pages
+permalink: /page-archive/
+author_profile: false
+lang: en
+translation_url: /id/page-archive/
+---
+<p class="odm-lead">A plain archive of site pages. For a cleaner directory that also includes posts and collections, use the <a href="/sitemap/">Sitemap</a>.</p>
+
+{% include base_path %}
+{% for post in site.pages %}
+  {% assign plang = post.lang | default: "en" %}
+  {% if plang == "en" and post.hidden != true %}{% include archive-single.html %}{% endif %}
+{% endfor %}

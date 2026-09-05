@@ -1,0 +1,35 @@
+{% assign current_lang = page.lang | default: site.default_lang | default: "en" %}
+
+{% if current_lang == "id" %}
+  {% assign current_code = "ID" %}
+  {% assign current_flag = "id" %}
+
+  {% assign target_lang = "en" %}
+  {% assign target_label = "Switch to English" %}
+{% else %}
+  {% assign current_code = "EN" %}
+  {% assign current_flag = "gb" %}
+
+  {% assign target_lang = "id" %}
+  {% assign target_label = "Ubah ke Bahasa Indonesia" %}
+{% endif %}
+
+{% if page.translation_url %}
+  {% assign target_url = page.translation_url %}
+{% elsif current_lang == "id" %}
+  {% assign target_url = "/" %}
+{% else %}
+  {% assign target_url = "/id/" %}
+{% endif %}
+
+<li class="masthead__menu-item persist odm-language-toggle">
+  <a
+    href="{{ target_url | relative_url }}"
+    hreflang="{{ target_lang }}"
+    aria-label="{{ target_label }}"
+    title="{{ target_label }}"
+  >
+    <span class="fi fi-{{ current_flag }}" aria-hidden="true"></span>
+    <span class="odm-lang-code">{{ current_code }}</span>
+  </a>
+</li>

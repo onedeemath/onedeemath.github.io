@@ -1,0 +1,14 @@
+{% assign odm_nav_groups = site.data["section-navigation"] %}
+{% assign odm_nav_items = odm_nav_groups[include.key] %}
+{% if odm_nav_items %}
+<nav class="odm-subnav" aria-label="{% if page.lang == 'id' %}Navigasi bagian{% else %}Section navigation{% endif %}">
+  <div class="odm-subnav-grid">
+  {% for item in odm_nav_items %}
+    <a class="odm-card odm-subnav-card" href="{{ item.url | relative_url }}">
+      <span class="odm-subnav-heading"><span class="odm-subnav-icon" aria-hidden="true">{{ item.icon }}</span><strong>{{ item.title }}</strong></span>
+      <span>{{ item.description }}</span>
+    </a>
+  {% endfor %}
+  </div>
+</nav>
+{% endif %}

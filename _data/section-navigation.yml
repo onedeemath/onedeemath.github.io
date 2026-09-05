@@ -1,0 +1,238 @@
+about_en:
+  - icon: "👤"
+    title: "Biodata"
+    url: "/about/biodata/"
+    description: "Compact biography, academic identity, interests, and current direction."
+
+  - icon: "💼"
+    title: "Experience"
+    url: "/about/experience/"
+    description: "How mathematical reasoning, data science, software engineering, research, and learning support connect across my academic experience."
+
+  - icon: "🏅"
+    title: "Awards & Recognition"
+    url: "/about/awards/"
+    description: "Academic distinctions, competition achievements, and research recognition."
+
+  - icon: "🤝"
+    title: "Associations"
+    url: "/about/associations/"
+    description: "Academic communities, student organizations, committees, and other affiliations."
+
+  - icon: "🧭"
+    title: "Academic Service"
+    url: "/academic-service/"
+    description: "Conference support, scientific editing, publication support, and student-project assistance."
+
+  - icon: "✅"
+    title: "Credentials"
+    url: "/credentials/"
+    description: "Selected external certificates and professional learning in mathematics, computing, and related areas."
+
+
+about_id:
+  - icon: "👤"
+    title: "Biodata"
+    url: "/id/about/biodata/"
+    description: "Biografi ringkas, identitas akademik, minat, dan arah saat ini."
+
+  - icon: "💼"
+    title: "Pengalaman"
+    url: "/id/about/experience/"
+    description: "Bagaimana penalaran matematis, sains data, rekayasa perangkat lunak, riset, dan pendampingan belajar saling terhubung dalam pengalaman akademik saya."
+
+  - icon: "🏅"
+    title: "Penghargaan & Pengakuan"
+    url: "/id/about/awards/"
+    description: "Predikat akademik, pencapaian kompetisi, dan pengakuan riset."
+
+  - icon: "🤝"
+    title: "Asosiasi"
+    url: "/id/about/associations/"
+    description: "Komunitas akademik, organisasi mahasiswa, kepanitiaan, dan afiliasi lainnya."
+
+  - icon: "🧭"
+    title: "Layanan Akademik"
+    url: "/id/academic-service/"
+    description: "Dukungan konferensi, penyuntingan ilmiah, dukungan publikasi, dan pendampingan proyek mahasiswa."
+
+  - icon: "✅"
+    title: "Kredensial"
+    url: "/id/credentials/"
+    description: "Sertifikasi eksternal dan pembelajaran profesional terpilih dalam matematika, komputasi, dan bidang terkait."
+
+
+education_en:
+  - icon: "🧱"
+    title: "Diploma (D3) — Software Foundations"
+    url: "/education/d3/"
+    description: "Three-year vocational study through software development, applied projects, mobile systems, educational applications, and early project evaluation."
+
+  - icon: "📊"
+    title: "Bachelor (S1) — Data Science & Research"
+    url: "/education/s1/"
+    description: "Transferred-entry study where mathematics, modeling, AI, numerical methods, and machine learning developed into formal research and publication."
+
+  - icon: "📐"
+    title: "Master (S2) — Mathematical Data Science"
+    url: "/education/s2/"
+    description: "Graduate study combining advanced data science, numerical methods, funded ECG research, deep learning, and statistical validation."
+
+  - icon: "📑"
+    title: "Academic Record"
+    url: "/academic-record/"
+    description: "Public-safe reconstruction of coursework, credits, grades, and degree outcomes."
+
+  - icon: "🔁"
+    title: "Diploma (D3) → Bachelor (S1) Equivalence"
+    url: "/education/d3-s1-equivalence/"
+    description: "How prior D3 coursework was formally recognized within the Bachelor (S1) transferred-entry pathway."
+
+
+education_id:
+  - icon: "🧱"
+    title: "Diploma III (D3) — Fondasi Perangkat Lunak"
+    url: "/id/education/d3/"
+    description: "Studi vokasi tiga tahun melalui pengembangan perangkat lunak, proyek terapan, sistem mobile, aplikasi pendidikan, dan evaluasi proyek awal."
+
+  - icon: "📊"
+    title: "Sarjana / Strata 1 (S1) — Sains Data & Riset"
+    url: "/id/education/s1/"
+    description: "Studi alih jenjang ketika matematika, pemodelan, AI, metode numerik, dan machine learning berkembang menjadi riset formal dan publikasi."
+
+  - icon: "📐"
+    title: "Magister / Strata 2 (S2) — Sains Data Matematis"
+    url: "/id/education/s2/"
+    description: "Studi pascasarjana yang menggabungkan sains data lanjut, metode numerik, riset ECG bersumber hibah, deep learning, dan validasi statistik."
+
+  - icon: "📑"
+    title: "Rekam Akademik"
+    url: "/id/academic-record/"
+    description: "Rekonstruksi publik yang aman mengenai mata kuliah, SKS, nilai, dan hasil studi."
+
+  - icon: "🔁"
+    title: "Ekivalensi Diploma III (D3) → Sarjana (S1)"
+    url: "/id/education/d3-s1-equivalence/"
+    description: "Bagaimana mata kuliah D3 direkognisi secara formal dalam jalur alih jenjang S1."
+
+
+research_en:
+  - icon: "🧭"
+    title: "Research Journey"
+    url: "/research/journey/"
+    description: "How software engineering, applied projects, AI, data science, numerical methods, and biomedical research developed across D3, S1, and S2."
+
+  - icon: "🧩"
+    title: "Research Areas"
+    url: "/research/areas/"
+    description: "Current and emerging interests across applied mathematics, numerical computing, machine learning, biomedical data, education, and human-centered intelligent systems."
+
+  - icon: "🧪"
+    title: "Research Process"
+    url: "/research/process/"
+    description: "How project development evolved into formal research: building and evaluation in D3, experimentation and publication in S1, and deeper methodological validation in S2."
+
+  - icon: "🔭"
+    title: "Future Directions"
+    url: "/research/future-directions/"
+    description: "Emerging questions at the intersection of mathematics, data science, software engineering, education, and human-centered applications."
+
+
+research_id:
+  - icon: "🧭"
+    title: "Perjalanan Riset"
+    url: "/id/research/journey/"
+    description: "Perkembangan rekayasa perangkat lunak, proyek terapan, AI, sains data, metode numerik, dan riset biomedis sepanjang D3, S1, dan S2."
+
+  - icon: "🧩"
+    title: "Area Riset"
+    url: "/id/research/areas/"
+    description: "Minat saat ini dan yang sedang berkembang pada matematika terapan, komputasi numerik, machine learning, data biomedis, pendidikan, dan sistem cerdas berpusat pada manusia."
+
+  - icon: "🧪"
+    title: "Proses Riset"
+    url: "/id/research/process/"
+    description: "Bagaimana pengembangan proyek berkembang menjadi riset formal: pembangunan dan evaluasi pada D3, eksperimen dan publikasi pada S1, serta validasi metodologis yang lebih mendalam pada S2."
+
+  - icon: "🔭"
+    title: "Arah Riset Berikutnya"
+    url: "/id/research/future-directions/"
+    description: "Pertanyaan yang sedang berkembang pada pertemuan matematika, sains data, rekayasa perangkat lunak, pendidikan, dan aplikasi berpusat pada manusia."
+
+
+teaching_en:
+  - icon: "🧭"
+    title: "Teaching Experience"
+    url: "/teaching/experience/"
+    description: "Teaching-assistant, practicum-assistant, and tutoring experience, with lessons learned from supporting students."
+
+  - icon: "📝"
+    title: "Study Notes & Resources"
+    url: "/teaching/lecture-notes/"
+    description: "Course-linked notes, worked examples, computational notebooks, visualizations, and other learning resources."
+
+  - icon: "📚"
+    title: "Books & Learning Resources"
+    url: "/teaching/textbooks/"
+    description: "Textbooks, reference materials, companion resources, and long-form learning materials used or recommended for study."
+
+  - icon: "🧮"
+    title: "Future Learning Support"
+    url: "/teaching/future-learning-support/"
+    description: "Exploratory plans for future tutoring, small-group learning, and short programs connecting mathematics and code."
+
+
+teaching_id:
+  - icon: "🧭"
+    title: "Pengalaman Mengajar"
+    url: "/id/teaching/experience/"
+    description: "Pengalaman sebagai asisten pengajar, asisten praktikum, dan tutor, beserta pelajaran dari pendampingan mahasiswa."
+
+  - icon: "📝"
+    title: "Catatan & Sumber Belajar"
+    url: "/id/teaching/lecture-notes/"
+    description: "Catatan terkait mata kuliah, contoh pembahasan, notebook komputasional, visualisasi, dan sumber belajar lainnya."
+
+  - icon: "📚"
+    title: "Buku & Sumber Belajar"
+    url: "/id/teaching/textbooks/"
+    description: "Buku teks, bahan referensi, sumber pendamping, dan materi belajar jangka panjang yang digunakan atau direkomendasikan."
+
+  - icon: "🧮"
+    title: "Rencana Dukungan Belajar"
+    url: "/id/teaching/future-learning-support/"
+    description: "Rencana eksploratif untuk les, kelompok belajar kecil, dan program singkat yang menghubungkan matematika dan pemrograman."
+
+
+cv_support_en:
+  - icon: "📑"
+    title: "Academic Record"
+    url: "/academic-record/"
+    description: "A public-safe academic record organized by course and degree level."
+
+  - icon: "✅"
+    title: "Credentials"
+    url: "/credentials/"
+    description: "Selected external certificates and professional learning records."
+
+  - icon: "🏅"
+    title: "Awards & Recognition"
+    url: "/about/awards/"
+    description: "Academic distinctions, competition achievements, and external recognition."
+
+
+cv_support_id:
+  - icon: "📑"
+    title: "Rekam Akademik"
+    url: "/id/academic-record/"
+    description: "Rekam akademik yang aman untuk dipublikasikan, disusun per mata kuliah dan jenjang pendidikan."
+
+  - icon: "✅"
+    title: "Kredensial"
+    url: "/id/credentials/"
+    description: "Sertifikasi eksternal dan rekam pembelajaran profesional terpilih."
+
+  - icon: "🏅"
+    title: "Penghargaan & Pengakuan"
+    url: "/id/about/awards/"
+    description: "Predikat akademik, pencapaian kompetisi, dan pengakuan eksternal."

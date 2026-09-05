@@ -1,0 +1,31 @@
+{% assign award = include.award %}
+{% if award %}
+<div class="odm-award-board">
+  <div class="odm-award-title">🏆 {{ award.title }} — {{ award.label }} {% if award.demo %}<span class="odm-demo">DEMO</span>{% endif %}</div>
+  {% assign best = site.people | where: "slug", award.best_student | first %}
+  <h3>Best Student</h3>
+  {% if best %}<p><a href="{{ best.url }}"><strong>{{ best.name }}</strong></a></p>{% endif %}
+
+  <h3>Nominees</h3>
+  <ul>
+  {% for slug in award.nominees %}
+    {% assign p = site.people | where: "slug", slug | first %}
+    {% if p %}<li><a href="{{ p.url }}">{{ p.name }}</a></li>{% endif %}
+  {% endfor %}
+  </ul>
+
+  <h3>Research Recognition</h3>
+  {% for tier_pair in award.tiers %}
+    {% assign tier_name = tier_pair[0] %}
+    <div class="odm-award-tier-row">
+      {% include tier-badge.html tier=tier_name %}
+      <span>
+      {% for slug in tier_pair[1] %}
+        {% assign p = site.people | where: "slug", slug | first %}
+        {% if p %}<a href="{{ p.url }}">{{ p.name }}</a>{% unless forloop.last %} · {% endunless %}{% endif %}
+      {% endfor %}
+      </span>
+    </div>
+  {% endfor %}
+</div>
+{% endif %}

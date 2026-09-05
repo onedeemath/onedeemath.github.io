@@ -1,0 +1,48 @@
+main_en:
+  - title: "About"
+    url: /about/
+  - title: "Education"
+    url: /education/
+  - title: "Research"
+    url: /research/
+  - title: "Projects"
+    url: /projects/
+  - title: "Publications"
+    url: /publications/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "CV"
+    url: /cv/
+
+main_id:
+  - title: "Tentang"
+    url: /id/about/
+  - title: "Pendidikan"
+    url: /id/education/
+  - title: "Riset"
+    url: /id/research/
+  - title: "Proyek"
+    url: /id/projects/
+  - title: "Publikasi"
+    url: /id/publications/
+  - title: "Pengajaran"
+    url: /id/teaching/
+  - title: "CV"
+    url: /id/cv/
+
+# Compatibility alias for older includes/plugins.
+main:
+  - title: "About"
+    url: /about/
+  - title: "Education"
+    url: /education/
+  - title: "Research"
+    url: /research/
+  - title: "Projects"
+    url: /projects/
+  - title: "Publications"
+    url: /publications/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "CV"
+    url: /cv/

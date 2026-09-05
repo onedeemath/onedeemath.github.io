@@ -1,0 +1,15 @@
+{% assign person = include.person %}
+<div class="odm-person-card">
+  <div class="odm-person-heading">
+    <a href="{{ person.url }}"><strong>{{ person.name }}</strong></a>
+    {% if person.demo %}<span class="odm-demo">DEMO</span>{% endif %}
+  </div>
+  {% if person.program %}<div class="odm-muted">{{ person.program }}</div>{% endif %}
+  {% if person.supervision.thesis %}<div class="odm-person-title">{{ person.supervision.thesis }}</div>{% endif %}
+  <div class="odm-chip-row">
+    {% if person.supervision.tier %}{% include tier-badge.html tier=person.supervision.tier %}{% endif %}
+    {% if person.supervision.best_student %}<span class="odm-chip">🏆 Best Student</span>{% endif %}
+    {% if person.supervision.nominee %}<span class="odm-chip">🏅 Nominee</span>{% endif %}
+  </div>
+  {% if person.roles %}<div class="odm-muted">Roles: {{ person.roles | join: ', ' }}</div>{% endif %}
+</div>

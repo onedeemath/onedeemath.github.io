@@ -1,0 +1,7 @@
+{% assign tier = include.tier | downcase %}
+{% if tier == 'platinum' %}<span class="odm-tier platinum">💎 Platinum</span>
+{% elsif tier == 'gold' %}<span class="odm-tier gold">🥇 Gold</span>
+{% elsif tier == 'silver' %}<span class="odm-tier silver">🥈 Silver</span>
+{% elsif tier == 'bronze' %}<span class="odm-tier bronze">🥉 Bronze</span>
+{% elsif tier == 'graduate' %}<span class="odm-tier graduate">🎓 Graduate</span>
+{% endif %}
